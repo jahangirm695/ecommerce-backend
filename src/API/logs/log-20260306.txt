@@ -1,0 +1,55 @@
+2026-03-06 17:11:55.952 +05:00 [INF] Database migration completed successfully
+2026-03-06 17:11:59.120 +05:00 [ERR] Failed executing DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-03-06 17:11:59.170 +05:00 [ERR] An exception occurred while iterating over the results of a query for context type 'ECommerce.Infrastructure.Data.ApplicationDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:5eb45e6a-b38c-483e-8a99-8d51ffe4142b
+Error Number:208,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:5eb45e6a-b38c-483e-8a99-8d51ffe4142b
+Error Number:208,State:1,Class:16
+2026-03-06 17:13:36.763 +05:00 [INF] Database migration completed successfully
+2026-03-06 17:13:39.813 +05:00 [INF] Database seeding completed successfully
+2026-03-06 17:13:42.453 +05:00 [INF] Starting E-Commerce API
+2026-03-06 17:13:42.848 +05:00 [INF] Now listening on: https://localhost:54328
+2026-03-06 17:13:42.852 +05:00 [INF] Now listening on: http://localhost:54329
+2026-03-06 17:13:42.929 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-06 17:13:42.930 +05:00 [INF] Hosting environment: Development
+2026-03-06 17:13:42.931 +05:00 [INF] Content root path: C:\Users\TLS\Downloads\ecommerce-backend\ecommerce-backend\src\API
+2026-03-06 20:56:13.202 +05:00 [INF] Database migration completed successfully
+2026-03-06 20:56:13.480 +05:00 [INF] Database seeding completed successfully
+2026-03-06 20:56:13.485 +05:00 [INF] Starting E-Commerce API
+2026-03-06 20:56:13.780 +05:00 [INF] Now listening on: https://localhost:54328
+2026-03-06 20:56:13.786 +05:00 [INF] Now listening on: http://localhost:54329
+2026-03-06 20:56:13.849 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-06 20:56:13.850 +05:00 [INF] Hosting environment: Development
+2026-03-06 20:56:13.853 +05:00 [INF] Content root path: D:\VibeProjects\ecommerce-backend\ecommerce-backend\src\API
